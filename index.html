@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Tutorial - Ghid Complet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#sidebar-nav" data-bs-offset="10" tabindex="0">
+    <div class="container-fluid">
+        <div class="row flex-nowrap">
+            <nav id="sidebar-nav" class="col-12 col-md-4 col-lg-3 d-md-block bg-light sidebar collapse" style="position: sticky; top: 0; height: 100vh; overflow-y: auto;">
+                <div class="pt-3 px-2">
+                    <h5 class="mb-3 text-success">
+                        <i class="bi bi-git"></i> Git Tutorial
+                    </h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#git-home">
+                                <i class="bi bi-house-door"></i> Git HOME
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#introducere">
+                                <i class="bi bi-book"></i> Introducere în Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#instalare">
+                                <i class="bi bi-download"></i> Instalare Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#configurare">
+                                <i class="bi bi-gear"></i> Configurare Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#incepeti">
+                                <i class="bi bi-play-circle"></i> Git Începeți
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#fisiere-noi">
+                                <i class="bi bi-file-plus"></i> Git Fisiere Noi
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#staging">
+                                <i class="bi bi-box-arrow-in-right"></i> Staging Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#commit">
+                                <i class="bi bi-check-circle"></i> Git Commit
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#etichetare">
+                                <i class="bi bi-tag"></i> Etichetare Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#stash">
+                                <i class="bi bi-archive"></i> Git Stash
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#istoric">
+                                <i class="bi bi-clock-history"></i> Istoricul Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#ajutor">
+                                <i class="bi bi-question-circle"></i> Ajutor Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#ramura">
+                                <i class="bi bi-diagram-3"></i> Ramură Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#imbinare">
+                                <i class="bi bi-link-45deg"></i> Îmbinare Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#flux">
+                                <i class="bi bi-arrow-repeat"></i> Flux de lucru Git
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#practici">
+                                <i class="bi bi-star"></i> Cele mai bune practici
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark py-1" href="#glosar">
+                                <i class="bi bi-book-half"></i> Glosar Git
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <main class="col-12 col-md-8 col-lg-9 px-md-4">
+                <section id="git-home" class="py-5">
+                    <div class="bg-success text-white p-5 rounded mb-4">
+                        <h1 class="display-4"><i class="bi bi-git"></i> Git Tutorial</h1>
+                        <p class="lead">Sistem de control al versiunilor distribuit</p>
+                    </div>
+                    <div class="alert alert-success" role="alert">
+                        <i class="bi bi-info-circle"></i> <strong>Git</strong> este un sistem de control al versiunilor gratuit și open-source, conceput pentru a gestiona totul, de la proiecte mici la foarte mari, cu viteză și eficiență.
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <h3>Ce veți învăța:</h3>
+                            <ul>
+                                <li><i class="bi bi-check-circle text-success"></i> Configurarea unui depozit Git</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Crearea și gestionarea ramurilor</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Comiterea modificărilor</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Colaborarea cu alți dezvoltatori</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Rezolvarea conflictelor</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <section id="introducere" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-book"></i> Introducere în Git</h2>
+                    <p class="fs-5">Git este un sistem de control al versiunilor distribuit care urmărește modificările din codul sursă în timpul dezvoltării software.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-success h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title text-success"><i class="bi bi-shield-check"></i> Avantaje Git</h5>
+                                    <ul>
+                                        <li>Viteză ridicată</li>
+                                        <li>Integritatea datelor</li>
+                                        <li>Suport pentru fluxuri de lucru non-liniare</li>
+                                        <li>Complet distribuit</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-success h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title text-success"><i class="bi bi-people"></i> Cine folosește Git?</h5>
+                                    <ul>
+                                        <li>Dezvoltatori software</li>
+                                        <li>Echipe de dezvoltare</li>
+                                        <li>Companii tech</li>
+                                        <li>Proiecte open-source</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-light p-3 mt-4">
+                        <strong>Exemplu de comandă Git:</strong><br>
+                        <code>$ git --version<br>git version 2.40.0</code>
+                    </div>
+                </section>
+                <section id="instalare" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-download"></i> Instalare Git</h2>
+                    <p class="fs-5">Git poate fi instalat pe diverse sisteme de operare:</p>
+                    <div class="accordion" id="installAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#windows">
+                                    <i class="bi bi-windows text-primary me-2"></i> Windows
+                                </button>
+                            </h2>
+                            <div id="windows" class="accordion-collapse collapse show" data-bs-parent="#installAccordion">
+                                <div class="accordion-body">
+                                    <ol>
+                                        <li>Descărcați Git de pe <a href="#" class="text-success">git-scm.com</a></li>
+                                        <li>Rulați installer-ul</li>
+                                        <li>Urmați pașii din wizard-ul de instalare</li>
+                                        <li>Verificați instalarea cu <code>git --version</code></li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#macos">
+                                    <i class="bi bi-apple text-dark me-2"></i> macOS
+                                </button>
+                            </h2>
+                            <div id="macos" class="accordion-collapse collapse" data-bs-parent="#installAccordion">
+                                <div class="accordion-body">
+                                    <div class="bg-light p-3">
+                                        <code># Folosind Homebrew<br>$ brew install git<br><br># Sau descărcați de pe git-scm.com</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#linux">
+                                    <i class="bi bi-ubuntu text-warning me-2"></i> Linux
+                                </button>
+                            </h2>
+                            <div id="linux" class="accordion-collapse collapse" data-bs-parent="#installAccordion">
+                                <div class="accordion-body">
+                                    <div class="bg-light p-3">
+                                        <code># Ubuntu/Debian<br>$ sudo apt-get install git<br><br># Fedora<br>$ sudo dnf install git</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="configurare" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-gear"></i> Configurare Git</h2>
+                    <p class="fs-5">După instalare, trebuie să configurați Git cu informațiile personale:</p>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Configurare identitate</h5>
+                            <div class="bg-light p-3">
+                                <code># Setare nume<br>$ git config --global user.name "Numele Dumneavoastră"<br><br># Setare email<br>$ git config --global user.email "email@exemplu.com"</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Configurare editor implicit</h5>
+                            <div class="bg-light p-3">
+                                <code>$ git config --global core.editor "code --wait"</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Verificare configurare</h5>
+                            <div class="bg-light p-3">
+                                <code>$ git config --list</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="incepeti" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-play-circle"></i> Git Începeți</h2>
+                    <p class="fs-5">Există două moduri de a începe un proiect Git:</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card h-100 border-success">
+                                <div class="card-header bg-success text-white">
+                                    <h5 class="mb-0"><i class="bi bi-folder-plus"></i> Inițializare depozit nou</h5>
+                                </div>
+                                <div class="card-body">
+                                    <p>Creați un depozit Git nou într-un director existent:</p>
+                                    <div class="bg-light p-3">
+                                        <code>$ cd proiectul-meu<br>$ git init</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card h-100 border-success">
+                                <div class="card-header bg-success text-white">
+                                    <h5 class="mb-0"><i class="bi bi-cloud-download"></i> Clonare depozit existent</h5>
+                                </div>
+                                <div class="card-body">
+                                    <p>Clonați un depozit existent de pe un server:</p>
+                                    <div class="bg-light p-3">
+                                        <code>$ git clone https://github.com/user/repo.git</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-info mt-4">
+                        <i class="bi bi-lightbulb"></i> <strong>Tip:</strong> Comanda <code>git init</code> creează un director .ascuns numit .git care conține toate metadatele necesare pentru depozit.
+                    </div>
+                </section>
+                <section id="fisiere-noi" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-file-plus"></i> Git Fisiere Noi</h2>
+                    <p class="fs-5">Ciclul de viață al fișierelor în Git:</p>
+                    <div class="row mt-4">
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark fs-1 text-success"></i>
+                                    <h6 class="mt-2">Untracked</h6>
+                                    <small>Fișier nou</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-plus fs-1 text-warning"></i>
+                                    <h6 class="mt-2">Staged</h6>
+                                    <small>Pregătit pentru commit</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-check fs-1 text-info"></i>
+                                    <h6 class="mt-2">Committed</h6>
+                                    <small>Salvat în depozit</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-x fs-1 text-danger"></i>
+                                    <h6 class="mt-2">Modified</h6>
+                                    <small>Modificat</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mt-4">
+                        <div class="card-body">
+                            <h5>Verificare status fișiere</h5>
+                            <div class="bg-light p-3">
+                                <code>$ git status<br><br>On branch main<br>Untracked files:<br>&nbsp;&nbsp;(use "git add &lt;file&gt;..." to include in what will be committed)<br>&nbsp;&nbsp;&nbsp;&nbsp;index.html<br><br>nothing added to commit but untracked files present</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="staging" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-box-arrow-in-right"></i> Staging Git</h2>
+                    <p class="fs-5">Zona de staging (index) este locul unde pregătiți fișierele pentru următorul commit.</p>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Adăugare fișiere în staging</h5>
+                            <div class="bg-light p-3">
+                                <code># Adăugare fișier specific<br>$ git add index.html<br><br># Adăugare toate fișierele<br>$ git add .<br><br># Adăugare fișiere după pattern<br>$ git add *.html</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-warning">
+                        <i class="bi bi-exclamation-triangle"></i> <strong>Atenție:</strong> Folosiți <code>git add .</code> cu atenție. Acesta va adăuga toate fișierele din directorul curent și subdirectoarele sale.
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Eliminare fișiere din staging</h5>
+                            <div class="bg-light p-3">
+                                <code>$ git reset HEAD index.html</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="commit" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-check-circle"></i> Git Commit</h2>
+                    <p class="fs-5">Commit-ul este operațiunea de a salva modificările din zona de staging în depozitul Git.</p>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Creare commit</h5>
+                            <div class="bg-light p-3">
+                                <code># Commit cu mesaj scurt<br>$ git commit -m "Adăugare pagină principală"<br><br># Commit cu mesaj detaliat<br>$ git commit -m "Refactorizare cod CSS<br><br>- Actualizare layout responsive<br>- Optimizare performanță<br>- Corectare bug-uri"</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-info mb-3">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0"><i class="bi bi-info-circle"></i> Bune practici pentru mesaje de commit</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li>Folosiți prezentul ("Adaugă" nu "Am adăugat")</li>
+                                <li>Fiți concis și clar</li>
+                                <li>Prima linie &lt;= 50 caractere</li>
+                                <li>Lăsați o linie goală între titlu și descriere</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Verificare istoric commit-uri</h5>
+                            <div class="bg-light p-3">
+                                <code>$ git log --oneline --graph --all</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="etichetare" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-tag"></i> Etichetare Git</h2>
+                    <p class="fs-5">Tag-urile sunt referințe specifice pentru puncte importante în istoricul proiectului (release-uri, versiuni).</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Tag-uri ușoare (lightweight)</h5>
+                                    <div class="bg-light p-3">
+                                        <code>$ git tag v1.0.0</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Tag-uri adnotate (annotated)</h5>
+                                    <div class="bg-light p-3">
+                                        <code>$ git tag -a v1.0.0 -m "Versiunea 1.0.0"</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h5>Listare și push tag-uri</h5>
+                            <div class="bg-light p-3">
+                                <code># Listare tag-uri locale<br>$ git tag<br><br># Listare detalii tag<br>$ git show v1.0.0<br><br># Push tag la remote<br>$ git push origin v1.0.0<br><br># Push toate tag-urile<br>$ git push origin --tags</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="stash" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-archive"></i> Git Stash</h2>
+                    <p class="fs-5">Stash vă permite să salvați temporar modificările ne-comitate pentru a le recupera mai târziu.</p>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Comenzi Stash</h5>
+                            <div class="bg-light p-3">
+                                <code># Salvare modificări în stash<br>$ git stash<br><br># Salvare cu mesaj<br>$ git stash save "Lucru pe feature X"<br><br># Listare stashes<br>$ git stash list<br><br># Aplicare ultimului stash<br>$ git stash apply<br><br># Aplicare stash specific<br>$ git stash apply stash@{1}<br><br># Eliminare stash<br>$ git stash drop stash@{0}<br><br># Aplicare și eliminare<br>$ git stash pop</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-info mt-4">
+                        <i class="bi bi-lightbulb"></i> <strong>Util:</strong> Stash este perfect când trebuie să comutați rapid pe altă ramură fără a face commit la modificările curente.
+                    </div>
+                </section>
+                <section id="istoric" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-clock-history"></i> Istoricul Git</h2>
+                    <p class="fs-5">Git oferă multiple moduri de a vizualiza și naviga prin istoricul commit-urilor.</p>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Comenzi pentru istoric</h5>
+                            <div class="bg-light p-3">
+                                <code># Istoric complet<br>$ git log<br><br># Istoric compact<br>$ git log --oneline<br><br># Istoric grafic<br>$ git log --graph --oneline --all<br><br># Istoric cu statistici<br>$ git log --stat<br><br># Istoric filtrat după autor<br>$ git log --author="Nume"<br><br># Istoric filtrat după dată<br>$ git log --since="2 weeks ago"</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-success mt-3">
+                        <div class="card-body">
+                            <h5 class="text-success"><i class="bi bi-search"></i> Căutare în istoric</h5>
+                            <div class="bg-light p-3">
+                                <code># Căutare după mesaj<br>$ git log --grep="fix"<br><br># Căutare după conținut<br>$ git log -S"funcțieX"</code>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="ajutor" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-question-circle"></i> Ajutor Git</h2>
+                    <p class="fs-5">Git include un sistem de ajutor integrat pentru a obține informații despre comenzi.</p>
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5>Obținere ajutor</h5>
+                            <div class="bg-light p-3">
+                                <code># Ajutor general<br>$ git help<br><br># Ajutor pentru comandă specifică<br>$ git help commit<br><br># Versiune scurtă de ajutor<br>$ git commit -h<br><br># Ajutor online (browser)<br>$ git help --web log</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-md-4 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-book fs-1 text-info"></i>
+                                    <h6 class="mt-2">Documentație oficială</h6>
+                                    <a href="#" class="btn btn-info btn-sm mt-2">git-scm.com/docs</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-youtube fs-1 text-danger"></i>
+                                    <h6 class="mt-2">Tutoriale video</h6>
+                                    <a href="#" class="btn btn-danger btn-sm mt-2">YouTube</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-stack-overflow fs-1 text-warning"></i>
+                                    <h6 class="mt-2">Comunitate</h6>
+                                    <a href="#" class="btn btn-warning btn-sm mt-2">Stack Overflow</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="ramura" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-diagram-3"></i> Ramură Git</h2>
+                    <p class="fs-5">Ramurile (branches) permit dezvoltarea paralelă a funcționalităților fără a afecta codul principal.</p>
+                    <div class="card">
+                        <div class="card-body">
+                            <h5>Operațiuni cu ramuri</h5>
+                            <div class="bg-light p-3">
+                                <code># Listare ramuri locale<br>$ git branch<br><br># Creare ramură nouă<br>$ git branch feature-noua<br><br># Comutare pe ramură<br>$ git checkout feature-noua<br><br># Creare și comutare<br>$ git checkout -b feature-noua<br><br># Redenumire ramură<br>$ git branch -m nume-vechi nume-nou<br><br># Ștergere ramură<br>$ git branch -d feature-noua</code>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-success mt-4">
+                        <i class="bi bi-info-circle"></i> <strong>Workflow tipic:</strong> Main → Develop → Feature → Release → Hotfix
+                    </div>
+                    <div class="card border-info">
+                        <div class="card-header bg-info text-white">
+                            <h5 class="mb-0">Strategii de branching</h5>
+                        </div>
+                        <div class="card-body">
+                            <ul>
+                                <li><strong>Git Flow:</strong> Main, Develop, Feature, Release, Hotfix</li>
+                                <li><strong>GitHub Flow:</strong> Main + Feature branches</li>
+                                <li><strong>GitLab Flow:</strong> Main + Environment branches</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <section id="imbinare" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-link-45deg"></i> Îmbinare Git</h2>
+                    <p class="fs-5">Îmbinarea (merge) combină modificările dintr-o ramură în alta.</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Merge Fast-Forward</h5>
+                                    <div class="bg-light p-3">
+                                        <code>$ git checkout main<br>$ git merge feature-noua</code>
+                                    </div>
+                                    <small class="text-muted">Când main nu are modificări noi</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Merge cu Conflict</h5>
+                                    <div class="bg-light p-3">
+                                        <code>$ git merge feature-noua<br>CONFLICT (content): Merge conflict in file.js</code>
+                                    </div>
+                                    <small class="text-muted">Necesită rezolvare manuală</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mt-3">
+                        <div class="card-body">
+                            <h5>Rebase vs Merge</h5>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6 class="text-info">Rebase</h6>
+                                    <div class="bg-light p-3">
+                                        <code>$ git checkout feature<br>$ git rebase main</code>
+                                    </div>
+                                    <p class="small">Istoric liniar, curat</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="text-success">Merge</h6>
+                                    <div class="bg-light p-3">
+                                        <code>$ git checkout main<br>$ git merge feature</code>
+                                    </div>
+                                    <p class="small">Păstrează istoricul exact</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-warning mt-4">
+                        <i class="bi bi-exclamation-triangle"></i> <strong>Atenție:</strong> Nu faceți rebase pe ramuri partajate (publice)!
+                    </div>
+                </section>
+                <section id="flux" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-arrow-repeat"></i> Flux de lucru Git</h2>
+                    <p class="fs-5">Un flux de lucru Git eficient asigură colaborarea fluidă și mentenanța codului.</p>
+                    <div class="card border-success mb-3">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="badge bg-success fs-4 me-3">1</div>
+                                <div>
+                                    <h5 class="mb-1">Setup Inițial</h5>
+                                    <p class="mb-0">Clonează depozitul și configurează environment-ul</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-info mb-3">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="badge bg-info fs-4 me-3">2</div>
+                                <div>
+                                    <h5 class="mb-1">Creare Branch</h5>
+                                    <p class="mb-0">Creează o ramură nouă pentru feature/bugfix</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-warning mb-3">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="badge bg-warning fs-4 me-3">3</div>
+                                <div>
+                                    <h5 class="mb-1">Dezvoltare</h5>
+                                    <p class="mb-0">Scrie cod, face commit-uri frecvente</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-primary mb-3">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="badge bg-primary fs-4 me-3">4</div>
+                                <div>
+                                    <h5 class="mb-1">Pull Request</h5>
+                                    <p class="mb-0">Creează PR pentru review</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-danger mb-3">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center">
+                                <div class="badge bg-danger fs-4 me-3">5</div>
+                                <div>
+                                    <h5 class="mb-1">Review & Merge</h5>
+                                    <p class="mb-0">Code review și îmbinare în main</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="practici" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-star"></i> Cele mai bune practici Git</h2>
+                    <p class="fs-5">Urmarea acestor practici vă va ajuta să mențineți un depozit curat și eficient.</p>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-success h-100">
+                                <div class="card-header bg-success text-white">
+                                    <h6 class="mb-0"><i class="bi bi-check-circle"></i> Commit-uri</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="mb-0">
+                                        <li>Commit-uri atomice (o singură modificare)</li>
+                                        <li>Mesaje clare și descriptive</li>
+                                        <li>Commit-uri frecvente</li>
+                                        <li>Verificați diff-ul înainte de commit</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-info h-100">
+                                <div class="card-header bg-info text-white">
+                                    <h6 class="mb-0"><i class="bi bi-diagram-3"></i> Branch-uri</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="mb-0">
+                                        <li>Nume descriptive pentru branch-uri</li>
+                                        <li>Ștergeți branch-urile după merge</li>
+                                        <li>Folosiți feature branches</li>
+                                        <li>Nu lucrați direct pe main</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-warning h-100">
+                                <div class="card-header bg-warning text-dark">
+                                    <h6 class="mb-0"><i class="bi bi-link-45deg"></i> Merge</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="mb-0">
+                                        <li>Folosiți pull requests pentru review</li>
+                                        <li>Rebase înainte de merge</li>
+                                        <li>Rezolvați conflictele prompt</li>
+                                        <li>Squash commit-urile când e necesar</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-danger h-100">
+                                <div class="card-header bg-danger text-white">
+                                    <h6 class="mb-0"><i class="bi bi-shield-x"></i> Ce să eviți</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="mb-0">
+                                        <li>Commit-uri pe main/master</li>
+                                        <li>Fișiere mari sau binare în Git</li>
+                                        <li>Mesaje de commit vagi</li>
+                                        <li>Force push pe branch-uri partajate</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="alert alert-success mt-4">
+                        <i class="bi bi-trophy"></i> <strong>Regula de aur:</strong> Tratați istoricul Git ca pe o poveste - fiecare commit ar trebui să aibă sens și să poată fi înțeles independent.
+                    </div>
+                </section>
+                <section id="glosar" class="py-5">
+                    <h2 class="text-success mb-4"><i class="bi bi-book-half"></i> Glosar Git</h2>
+                    <p class="fs-5">Termeni esențiali în ecosistemul Git:</p>
+                    <div class="accordion" id="glosarAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#repo">
+                                    Repository (Repo)
+                                </button>
+                            </h2>
+                            <div id="repo" class="accordion-collapse collapse show" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    Un depozit Git conține toate fișierele, folderele și istoricul complet al modificărilor proiectului.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#commit-term">
+                                    Commit
+                                </button>
+                            </h2>
+                            <div id="commit-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    O instantanee a stării proiectului la un moment dat, cu un mesaj descriptiv al modificărilor.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#branch-term">
+                                    Branch
+                                </button>
+                            </h2>
+                            <div id="branch-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    O linie independentă de dezvoltare care permite lucrul paralel pe funcționalități diferite.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#merge-term">
+                                    Merge
+                                </button>
+                            </h2>
+                            <div id="merge-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    Procesul de integrare a modificărilor dintr-o ramură în alta.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#clone-term">
+                                    Clone
+                                </button>
+                            </h2>
+                            <div id="clone-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    Crearea unei copii locale complete a unui depozit remote.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pull-term">
+                                    Pull
+                                </button>
+                            </h2>
+                            <div id="pull-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    Descărcarea și integrarea modificărilor dintr-un depozit remote în depozitul local.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#push-term">
+                                    Push
+                                </button>
+                            </h2>
+                            <div id="push-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    Încărcarea commit-urilor locale către un depozit remote.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#remote-term">
+                                    Remote
+                                </button>
+                            </h2>
+                            <div id="remote-term" class="accordion-collapse collapse" data-bs-parent="#glosarAccordion">
+                                <div class="accordion-body">
+                                    O copie a depozitului găzduită pe un server (GitHub, GitLab, Bitbucket etc.).
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card border-success mt-4">
+                        <div class="card-body text-center">
+                            <h5 class="text-success mb-3"><i class="bi bi-graduation-cap"></i> Felicitări!</h5>
+                            <p>Ați parcurs tutorialul complet Git. Acum sunteți pregătit să folosiți Git eficient în proiectele dumneavoastră!</p>
+                            <a href="#git-home" class="btn btn-success">
+                                <i class="bi bi-arrow-up"></i> Înapoi la început
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
